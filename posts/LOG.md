@@ -17,3 +17,4 @@
 | 2026-11-24 | Tue | Stop ice dams before they start (seal attic air leaks, top up insulation, clear soffit vents, roof-rake eaves from ground) | One-visit service call / Essential Care plan |
 | 2026-11-27 | Fri | After the feast: reset your kitchen (range hood filter, dishwasher filter, under-sink drips, grease out of disposal) | Kitchen remodeling |
 | 2026-12-01 | Tue | Hang holiday lights the safe way (outdoor-rated lights/cords, GFCI outlets, ladder on firm dry ground, timer off overnight) | One-visit service call / Essential Care plan |
+| 2026-12-04 | Fri | Winter bathroom moisture check (fan 20 min after showers, re-caulk tub/shower seams, soft floor near toilet, dust fan grille) | Bathroom remodeling |
