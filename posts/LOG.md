@@ -20,3 +20,4 @@
 | 2026-12-04 | Fri | Winter bathroom moisture check (fan 20 min after showers, re-caulk tub/shower seams, soft floor near toilet, dust fan grille) | Bathroom remodeling |
 | 2026-12-08 | Tue | Breathe easy all winter (test CO alarms, humidity 30–50%, clean dryer vent/lint duct, clear snow from exhaust vents) | One-visit service call / Essential Care plan |
 | 2026-12-11 | Fri | Fresh walls for the new year (fill decor nail holes, fix nail pops/hairline cracks, wash scuffs before touch-ups, re-caulk trim gaps) | House painting (maintenance with service as the fix) |
+| 2026-12-15 | Tue | Water heater winter check (set 120°F, flush sediment, check for rust/drips, clear clutter around unit) | One-visit service call / Essential Care plan |
