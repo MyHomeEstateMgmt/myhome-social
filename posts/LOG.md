@@ -22,3 +22,4 @@
 | 2026-12-11 | Fri | Fresh walls for the new year (fill decor nail holes, fix nail pops/hairline cracks, wash scuffs before touch-ups, re-caulk trim gaps) | House painting (maintenance with service as the fix) |
 | 2026-12-15 | Tue | Water heater winter check (set 120°F, flush sediment, check for rust/drips, clear clutter around unit) | One-visit service call / Essential Care plan |
 | 2026-12-18 | Fri | Knock out your winter fix-it list (running toilet, dripping faucet, loose cabinet doors/hinges, sticking/unlatching doors) | Dedicated handyman visit (maintenance with service as the fix) |
+| 2026-12-22 | Tue | Keep the holidays fire-safe (water live tree daily, tree/decor 3 ft from heat, space heaters straight into wall, fireplace ashes in metal can) | One-visit safety check / Essential Care plan |
