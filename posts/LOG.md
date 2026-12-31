@@ -25,3 +25,4 @@
 | 2026-12-22 | Tue | Keep the holidays fire-safe (water live tree daily, tree/decor 3 ft from heat, space heaters straight into wall, fireplace ashes in metal can) | One-visit safety check / Essential Care plan |
 | 2026-12-25 | Fri | The toughest floor for salt season (seals against salt/slush, oil wipes up, resists hot tires/chemicals, brightens garage) | Epoxy garage floors (spotlight) |
 | 2026-12-29 | Tue | Protect your pipes in a deep freeze (open sink cabinets on outside walls, drip faucets on subzero nights, insulate garage/crawlspace pipes, keep garage door shut) | One-visit service call / Essential Care plan |
+| 2027-01-01 | Fri | Plan your home's whole year ahead (winter inspection, spring gutters/roof/AC, summer caulk/paint/deck, fall furnace/freeze prep) | Concierge plans (maintenance with service as the fix) |
